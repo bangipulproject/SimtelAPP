@@ -1,0 +1,13 @@
+{
+  "app": "SIMTEL",
+  "package": "id.simtel.portaltiket",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "forceUpdate": true,
+  "minSupportedVersion": "1.0.2",
+  "apk": "SimtelPortalTiket-v1.0.2.apk",
+  "apkUrl": "https://raw.githubusercontent.com/bangipulproject/SimtelAPP/main/SimtelPortalTiket-v1.0.2.apk",
+  "releaseUrl": "https://github.com/bangipulproject/SimtelAPP/releases/latest",
+  "releaseNotes": "Splash screen animasi + nomor versi; kuki ci_session tersimpan permanen; kamera selfi stabil di semua Android (tanpa loop penolakan & senter dilepas saat kamera aktif); tombol Cek Release Terbaru + update wajib dari GitHub; deteksi aplikasi Fake GPS terpasang maupun sedang dipakai & blokir absensi lokasi tiruan.",
+  "updatedAt": "2026-12-29"
+}
