@@ -1,13 +1,13 @@
 ﻿{
   "app": "SIMTEL",
   "package": "id.simtel.portaltiket",
-  "version": "1.0.4",
-  "versionCode": 5,
+  "version": "1.0.7",
+  "versionCode": 8,
   "forceUpdate": true,
-  "minSupportedVersion": "1.0.4",
-  "apk": "SimtelPortalTiket-v1.0.4.apk",
-  "apkUrl": "https://raw.githubusercontent.com/bangipulproject/SimtelAPP/main/SimtelPortalTiket-v1.0.4.apk",
+  "minSupportedVersion": "1.0.7",
+  "apk": "SimtelPortalTiket-v1.0.7.apk",
+  "apkUrl": "https://raw.githubusercontent.com/bangipulproject/SimtelAPP/main/SimtelPortalTiket-v1.0.7.apk",
   "releaseUrl": "https://github.com/bangipulproject/SimtelAPP/releases/latest",
-  "releaseNotes": "Perbaikan kamera/lokasi absensi di HP Android (error izin kamera & lokasi gagal), restore halaman terakhir, cek update otomatis wajib, anti Fake GPS, performa lebih ringan.",
+  "releaseNotes": "Popup tiket baru modern dengan 1 tombol Terima Tiket dan mati otomatis dalam 1 menit; alarm istirahat jam 01.00-09.00; WebView realtime (refresh otomatis saat tiket baru + polling 5 detik); splash tanpa blank putih & tanpa kata Teknisi; kamera/lokasi aman anti Fake GPS; update langsung di dalam app.",
   "updatedAt": "2026-12-29"
 }
